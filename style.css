@@ -21,6 +21,18 @@ body {
   background: #f0f0f0;
 }
 
+.nsection{
+  max-width: 1200px;
+  width: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+
+
 .logo {
   font-size: 26px;
   font-weight: 700;
@@ -231,8 +243,8 @@ nav a:hover {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
+  grid-template-columns: repeat(3, 2fr);
+  gap: 60px;
 }
 
 .card {
@@ -265,6 +277,12 @@ nav a:hover {
 .footer-section {
   background: #012636;
   padding: 90px 100px 50px;
+}
+
+.fosection{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 /* CTA BOX */

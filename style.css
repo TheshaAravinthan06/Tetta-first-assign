@@ -18,20 +18,18 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 22px 100px;
-  background: #f0f0f0;
+  /* background: #f0f0f0; */
 }
 
 .nsection{
   max-width: 1200px;
   width: 100%;
-  background: transparent;
-  display: flex;
+  /* background:#f0f0f0 ; */
+  /* display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: center; */
   margin: 0 auto;
 }
-
-
 
 .logo {
   font-size: 26px;
@@ -231,7 +229,7 @@ nav a:hover {
   height: 8px;
   background: #0087ad;
   border-radius: 2px;
-  
+  transform: skewX(-30deg);
 }
 
 .subtitle {
@@ -279,7 +277,7 @@ nav a:hover {
   padding: 90px 100px 50px;
 }
 
-.fosection{
+.fooection{
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
@@ -287,7 +285,6 @@ nav a:hover {
 
 /* CTA BOX */
 .cta-wrapper {
-  
   border-radius: 30px;
   padding: 55px 65px;
   display: flex;

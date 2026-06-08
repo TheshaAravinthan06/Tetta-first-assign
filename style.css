@@ -286,7 +286,7 @@ nav a:hover {
 /* CTA BOX */
 .cta-wrapper {
   border-radius: 30px;
-  padding: 55px 65px;
+  padding: 55px 5px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -294,25 +294,19 @@ nav a:hover {
 }
 
 .cta-left {
-  max-width: 500px;
+  max-width: 700px;
   background: #01536b;
-  /* display: flex;
-  justify-content: center;
-  text-align: center;
-  flex-direction: column; */
   padding: 30px 30px 30px 20px;
   border-top-right-radius: 40px;
   border-bottom-right-radius: 40px;
 }
 
 .cta-left h2 {
-  
   color: white;
-  font-size: 24px;
+  font-size: 32px;
   line-height: 1.4;
   font-weight: 700;
   margin-bottom: 16px;
-  
 }
 
 .cta-left p {
@@ -421,8 +415,9 @@ nav a:hover {
 }
 
 .cta-right img {
-  width: 160px;
+  width: 140px;
   filter: drop-shadow(0 20px 20px rgba(0,0,0,0.35));
+  margin-right: 90px;
 }
 
 /* FOOTER LINKS */
@@ -538,7 +533,11 @@ nav a:hover {
   .grid { grid-template-columns: repeat(2, 1fr); }
   .footer-section { padding: 70px 50px 40px; }
   .cta-wrapper { padding: 45px 40px; }
+  .cta-right img {
+    padding-left: 20px;
 }
+}
+
 
 /* ========================
    MOBILE RESPONSIVE
@@ -611,6 +610,11 @@ nav a:hover {
   }
 
   .social-icons { justify-content: flex-start; }
+
+   .cta-right img {
+    margin-right: 0px;
+}
+}
 
   /* =======================
    TABLET RESPONSIVE
